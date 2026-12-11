@@ -175,8 +175,8 @@ The objective is to explore adapting language models to financial terminology, d
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
-cd YOUR_REPOSITORY
+git clone https://github.com/emna-khemiri/Agentic-Financial-Reconciliation-Operations-Automation.git
+cd Agentic Financial-Reconciliation-Operations-Automation
 ```
 
 ### 2. Configure Environment Variables
